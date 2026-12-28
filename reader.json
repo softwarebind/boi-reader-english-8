@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "english-8",
+  "repo": "softwarebind/boi-reader-english-8",
+  "title": "English For Today",
+  "subtitle": "Class Eight",
+  "classLevels": [
+    8
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 156,
+  "totalPages": 156,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T00:00:00.000Z"
+}
